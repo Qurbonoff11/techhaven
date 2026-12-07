@@ -1,0 +1,13 @@
+@import "tailwindcss";
+@theme {
+  --color-bg: #0b0b0d;
+  --color-panel: #141417;
+  --color-line: #26262b;
+  --color-brand: #ff6a00;
+  --font-display: 'Orbitron', sans-serif;
+}
+body { color-scheme: dark; background: var(--color-bg); color: #e8e8ea; font-family: Inter, sans-serif; }
+@layer components {
+  .input { @apply w-full rounded-md border border-line bg-bg px-3 py-2 text-sm outline-none focus:border-brand; }
+  .btn { @apply rounded-md bg-brand px-4 py-2 text-sm font-semibold text-black transition hover:brightness-110 focus-visible:outline-2 focus-visible:outline-white; }
+}

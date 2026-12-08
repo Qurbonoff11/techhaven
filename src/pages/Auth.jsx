@@ -59,7 +59,6 @@ export default function Auth({ mode }) {
             {isSignUp ? "Kirish" : "Ro'yxatdan o'tish"}
           </Link>
         </p>
-        
       </motion.form>
     </div>
   );

@@ -73,7 +73,7 @@ function HeroArt() {
 
 export default function Hero() {
   return (
-    <section className="grid items-center gap-6 overflow-hidden rounded-xl border border-line bg-gradient-to-br from-[#16161a] to-bg p-8 md:grid-cols-2 md:p-12">
+    <section className="grid items-center gap-6 overflow-hidden rounded-xl border border-line bg-linear-to-br from-[#16161a] to-bg p-8 md:grid-cols-2 md:p-12">
       <div>
         <R custom={0}>
           <h1 className="font-display text-4xl font-extrabold leading-tight md:text-5xl">

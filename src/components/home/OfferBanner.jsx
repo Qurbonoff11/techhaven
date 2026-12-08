@@ -30,7 +30,7 @@ export default function OfferBanner() {
       initial={{ opacity: 0, scale: 0.97 }}
       whileInView={{ opacity: 1, scale: 1 }}
       viewport={{ once: true }}
-      className="mt-10 rounded-xl border border-line bg-gradient-to-r from-panel to-[#2a1405] p-8"
+      className="mt-10 rounded-xl border border-line bg-linear-to-r from-panel to-[#2a1405] p-8"
     >
       <div className="text-xs text-brand">CHEKLANGAN TAKLIF</div>
       <div className="font-display text-3xl font-bold">
